@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.143-beta")
+    compileOnly("io.papermc.paper:paper-api:26.4-rc-1.build.29-alpha")
     compileOnly("com.github.retrooper:packetevents-spigot:2.14.0")
     testImplementation(kotlin("test"))
 }
@@ -38,8 +38,8 @@ tasks.test {
 }
 
 tasks.runServer {
-    minecraftVersion("26.3")
-    downloadPlugins {
-        modrinth("packetevents", "2.14.0+spigot")
-    }
+    minecraftVersion("26.4")
+//    downloadPlugins {
+//        modrinth("packetevents", "2.14.0+spigot")
+//    }
 }
